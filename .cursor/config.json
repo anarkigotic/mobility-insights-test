@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getcursor/cursor/main/schemas/config.json",
+  "projectName": "mobility-insights",
+  "ignore": [
+    "node_modules",
+    "dist",
+    ".git",
+    "coverage",
+    "prisma/migrations"
+  ],
+  "priorityDirectories": [
+    "src/domain",
+    "src/application",
+    "src/infrastructure",
+    "src/interfaces",
+    "prisma"
+  ],
+  "defaultModel": "gpt-4",
+  "autoSave": true,
+  "agent": {
+    "enabled": true,
+    "maxContextFiles": 50
+  },
+  "commands": {
+    "migrate": "pnpm prisma migrate dev --name auto",
+    "generate": "pnpm prisma generate",
+    "start": "pnpm run start:dev",
+    "lint": "pnpm run lint",
+    "test": "pnpm test",
+    "build": "pnpm run build"
+  },
+  "editor": {
+    "commentPrefix": "//",
+    "typescript": {
+      "strictMode": true,
+      "useBarrelFiles": false
+    }
+  }
+}
